@@ -33,7 +33,7 @@ A interface divide os testes em duas categorias principais:
 ## 📁 Estrutura do Projeto
 
 ```text
-├── NTA.py              # Código principal e lógica de execução dos comandos
+├── main.py             # Código principal e lógica de execução dos comandos
 ├── main.ui             # Arquivo de interface gerado no Qt Designer
 └── requirements.txt    # Dependências do projeto
 ```
@@ -70,7 +70,7 @@ A interface divide os testes em duas categorias principais:
 
 4. **Execute a aplicação:**
    ```bash
-   python NTA.py
+   python main.py
    ```
 
 ---
